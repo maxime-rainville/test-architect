@@ -24,6 +24,7 @@ Add your generated images here. Create subfolders and use the filenames referenc
 - `products/unliftable-thor-hammer/` — `unliftable-thor-hammer-01.webp` through `04.webp` (see `IMAGE-PROMPTS.md`).
 - `products/invisible-sculpture/` — `invisible-sculpture-01.webp` through `04.webp` (ink line diagrams of an empty floor square and a certificate; no product photographs; see `IMAGE-PROMPTS.md`).
 - `products/sentinel-monolith/` — `sentinel-monolith-01.webp` through `04.webp` (2001-style matte black monolith; see `IMAGE-PROMPTS.md`).
+- `products/homemade-loft-bed/` — `homemade-loft-bed-01.webp` through `04.webp` (same empty loft bed in blush pink, cloud white, sage, and sky blue; see `IMAGE-PROMPTS.md`).
 - `articles/postmodern-solar-panels/` — `postmodern-solar-panels-01.webp` through `04.webp` (see `IMAGE-PROMPTS.md`).
 - `articles/lighthouse-house-renovation/` — `lighthouse-house-renovation-01.webp` through `04.webp` (see `IMAGE-PROMPTS.md`).
 - `articles/alex-morgan-award/` — `alex-morgan-award-01.webp` through `04.webp` (award-show + fictional project stills; see `IMAGE-PROMPTS.md`).

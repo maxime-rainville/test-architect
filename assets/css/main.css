@@ -678,6 +678,17 @@ a:hover {
   font-weight: 600;
 }
 
+/* Query preselect on the homemade loft bed gallery. */
+.project-gallery figure.is-selected img {
+  outline: 3px solid #1a1a1a;
+  outline-offset: 4px;
+}
+
+.selected-colour {
+  font-weight: 600;
+  margin: 0 0 1em;
+}
+
 /* Two independent option axes; not a combination matrix */
 .product-option-lists {
   display: grid;
