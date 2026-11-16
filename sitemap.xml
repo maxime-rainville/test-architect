@@ -132,7 +132,7 @@
   </url>
   <url>
     <loc>https://maxime-rainville.github.io/test-architect/products/</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -178,6 +178,11 @@
   <url>
     <loc>https://maxime-rainville.github.io/test-architect/products/homemade-loft-bed.html</loc>
     <lastmod>2026-10-12</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://maxime-rainville.github.io/test-architect/products/cold-fusion-nuclear-reactor.html</loc>
+    <lastmod>2026-11-16</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
