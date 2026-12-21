@@ -7,7 +7,7 @@ Fictional long-form article on decorative / postmodern solar as architectural je
 ## Page copy
 
 **Title:** Postmodern Solar Panels  
-**Byline:** By Jordan Ellis · 12 March 2025  
+**Byline:** By Jordan Lee · 12 March 2025  
 **Photo credit:** All photos: Avery Quinn  
 
 **Body outline (interleaved figures):**
